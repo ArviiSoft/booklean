@@ -49,16 +49,16 @@
     "turndown": "^7.2.5"
   },
   "devDependencies": {
-    "@types/react": "^19.1.9",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.9",
     "@vitejs/plugin-react": "^6.3.0",
     "electron": "^40.0.0",
     "electron-builder": "^26.0.12",
-    "playwright": "^1.65.0",
+    "playwright": "^1.65.1",
     "pngjs": "^7.0.0",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "build": {
     "appId": "com.booklean.desktop",
